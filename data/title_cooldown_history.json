@@ -5360,5 +5360,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-11-28T08:33:15.868238+00:00",
     "run_start_time": "2026-11-28T08:33:15.868238+00:00"
+  },
+  {
+    "tmdb_id": 155,
+    "title": "The Dark Knight",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-11-28T20:39:44.818114+00:00",
+    "run_start_time": "2026-11-28T20:39:44.818114+00:00"
+  },
+  {
+    "tmdb_id": 157336,
+    "title": "Interstellar",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-11-28T20:39:44.818114+00:00",
+    "run_start_time": "2026-11-28T20:39:44.818114+00:00"
+  },
+  {
+    "tmdb_id": 121,
+    "title": "The Lord of the Rings: The Two Towers",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-11-28T20:39:44.818114+00:00",
+    "run_start_time": "2026-11-28T20:39:44.818114+00:00"
   }
 ]
