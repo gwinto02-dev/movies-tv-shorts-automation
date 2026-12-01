@@ -5444,5 +5444,19 @@
     "concept_type": "Decade Spotlight Trio",
     "timestamp": "2026-11-30T09:12:58.664482+00:00",
     "run_start_time": "2026-11-30T09:12:58.664482+00:00"
+  },
+  {
+    "tmdb_id": 1244523,
+    "title": "Beware Boiúna",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-01T03:20:42.833226+00:00",
+    "run_start_time": "2026-12-01T03:20:42.833226+00:00"
+  },
+  {
+    "tmdb_id": 1584720,
+    "title": "Recep Ivedik 8: On Tab",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-01T03:20:42.833226+00:00",
+    "run_start_time": "2026-12-01T03:20:42.833226+00:00"
   }
 ]
