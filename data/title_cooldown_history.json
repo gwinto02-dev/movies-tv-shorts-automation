@@ -5458,5 +5458,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-01T03:20:42.833226+00:00",
     "run_start_time": "2026-12-01T03:20:42.833226+00:00"
+  },
+  {
+    "tmdb_id": 1255833,
+    "title": "Whalefall",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-02T03:57:50.314560+00:00",
+    "run_start_time": "2026-12-02T03:57:50.314560+00:00"
+  },
+  {
+    "tmdb_id": 1567605,
+    "title": "Ebenezer",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-02T03:57:50.314560+00:00",
+    "run_start_time": "2026-12-02T03:57:50.314560+00:00"
+  },
+  {
+    "tmdb_id": 1813355,
+    "title": "A Story of Derry",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-02T03:57:50.314560+00:00",
+    "run_start_time": "2026-12-02T03:57:50.314560+00:00"
   }
 ]
