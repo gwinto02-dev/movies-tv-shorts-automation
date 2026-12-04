@@ -5521,5 +5521,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-04T08:12:36.440985+00:00",
     "run_start_time": "2026-12-04T08:12:36.440985+00:00"
+  },
+  {
+    "tmdb_id": 980431,
+    "title": "Avatar Aang: The Last Airbender",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-04T21:16:20.541798+00:00",
+    "run_start_time": "2026-12-04T21:16:20.541798+00:00"
+  },
+  {
+    "tmdb_id": 378064,
+    "title": "A Silent Voice: The Movie",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-04T21:16:20.541798+00:00",
+    "run_start_time": "2026-12-04T21:16:20.541798+00:00"
+  },
+  {
+    "tmdb_id": 1891,
+    "title": "The Empire Strikes Back",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-04T21:16:20.541798+00:00",
+    "run_start_time": "2026-12-04T21:16:20.541798+00:00"
   }
 ]
