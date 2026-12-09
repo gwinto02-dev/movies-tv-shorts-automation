@@ -5689,5 +5689,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-08T19:10:55.997265+00:00",
     "run_start_time": "2026-12-08T19:10:55.997265+00:00"
+  },
+  {
+    "tmdb_id": 858035,
+    "title": "Klara and the Sun",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-09T12:08:35.379974+00:00",
+    "run_start_time": "2026-12-09T12:08:35.379974+00:00"
+  },
+  {
+    "tmdb_id": 1288438,
+    "title": "Godzilla x Kong: Supernova",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-09T12:08:35.379974+00:00",
+    "run_start_time": "2026-12-09T12:08:35.379974+00:00"
+  },
+  {
+    "tmdb_id": 1401586,
+    "title": "Sonic the Hedgehog 4",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-09T12:08:35.379974+00:00",
+    "run_start_time": "2026-12-09T12:08:35.379974+00:00"
   }
 ]
