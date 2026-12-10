@@ -5731,5 +5731,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-10T03:48:51.970427+00:00",
     "run_start_time": "2026-12-10T03:48:51.970427+00:00"
+  },
+  {
+    "tmdb_id": 1481600,
+    "title": "Operation Kabul",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-10T23:39:01.585808+00:00",
+    "run_start_time": "2026-12-10T23:39:01.585808+00:00"
+  },
+  {
+    "tmdb_id": 969681,
+    "title": "Spider-Man: Brand New Day",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-10T23:39:01.585808+00:00",
+    "run_start_time": "2026-12-10T23:39:01.585808+00:00"
+  },
+  {
+    "tmdb_id": 1653298,
+    "title": "Prasert",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-10T23:39:01.585808+00:00",
+    "run_start_time": "2026-12-10T23:39:01.585808+00:00"
   }
 ]
