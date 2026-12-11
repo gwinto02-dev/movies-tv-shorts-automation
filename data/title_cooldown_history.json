@@ -5752,5 +5752,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-10T23:39:01.585808+00:00",
     "run_start_time": "2026-12-10T23:39:01.585808+00:00"
+  },
+  {
+    "tmdb_id": 1368337,
+    "title": "The Odyssey",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-11T15:56:19.935128+00:00",
+    "run_start_time": "2026-12-11T15:56:19.935128+00:00"
+  },
+  {
+    "tmdb_id": 755898,
+    "title": "War of the Worlds",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-11T15:56:19.935128+00:00",
+    "run_start_time": "2026-12-11T15:56:19.935128+00:00"
+  },
+  {
+    "tmdb_id": 1423191,
+    "title": "Resident Evil",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-11T15:56:19.935128+00:00",
+    "run_start_time": "2026-12-11T15:56:19.935128+00:00"
   }
 ]
