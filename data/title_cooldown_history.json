@@ -5794,5 +5794,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-12T09:59:17.673479+00:00",
     "run_start_time": "2026-12-12T09:59:17.673479+00:00"
+  },
+  {
+    "tmdb_id": 238,
+    "title": "The Godfather",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-13T04:59:08.708036+00:00",
+    "run_start_time": "2026-12-13T04:59:08.708036+00:00"
+  },
+  {
+    "tmdb_id": 389,
+    "title": "12 Angry Men",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-13T04:59:08.708036+00:00",
+    "run_start_time": "2026-12-13T04:59:08.708036+00:00"
+  },
+  {
+    "tmdb_id": 240,
+    "title": "The Godfather Part II",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-13T04:59:08.708036+00:00",
+    "run_start_time": "2026-12-13T04:59:08.708036+00:00"
   }
 ]
