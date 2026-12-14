@@ -5836,5 +5836,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-13T22:24:18.626141+00:00",
     "run_start_time": "2026-12-13T22:24:18.626141+00:00"
+  },
+  {
+    "tmdb_id": 1389765,
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-14T15:00:50.222373+00:00",
+    "run_start_time": "2026-12-14T15:00:50.222373+00:00"
+  },
+  {
+    "tmdb_id": 1400940,
+    "title": "Clayface",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-14T15:00:50.222373+00:00",
+    "run_start_time": "2026-12-14T15:00:50.222373+00:00"
+  },
+  {
+    "tmdb_id": 1625106,
+    "title": "Permafrost",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-14T15:00:50.222373+00:00",
+    "run_start_time": "2026-12-14T15:00:50.222373+00:00"
   }
 ]
