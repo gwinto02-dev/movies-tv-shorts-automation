@@ -5857,5 +5857,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-14T15:00:50.222373+00:00",
     "run_start_time": "2026-12-14T15:00:50.222373+00:00"
+  },
+  {
+    "tmdb_id": 1286656,
+    "title": "I Play Rocky",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-15T14:30:13.391666+00:00",
+    "run_start_time": "2026-12-15T14:30:13.391666+00:00"
+  },
+  {
+    "tmdb_id": 1090869,
+    "title": "The Lord of the Rings: The Hunt for Gollum",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-15T14:30:13.391666+00:00",
+    "run_start_time": "2026-12-15T14:30:13.391666+00:00"
+  },
+  {
+    "tmdb_id": 1620662,
+    "title": "The Champs",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-15T14:30:13.391666+00:00",
+    "run_start_time": "2026-12-15T14:30:13.391666+00:00"
   }
 ]
