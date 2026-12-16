@@ -5878,5 +5878,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-15T14:30:13.391666+00:00",
     "run_start_time": "2026-12-15T14:30:13.391666+00:00"
+  },
+  {
+    "tmdb_id": 129,
+    "title": "Spirited Away",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-16T08:52:02.964582+00:00",
+    "run_start_time": "2026-12-16T08:52:02.964582+00:00"
+  },
+  {
+    "tmdb_id": 1458099,
+    "title": "The Only Living Pickpocket in New York",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-16T08:52:02.964582+00:00",
+    "run_start_time": "2026-12-16T08:52:02.964582+00:00"
+  },
+  {
+    "tmdb_id": 1204680,
+    "title": "Coyote vs. Acme",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-16T08:52:02.964582+00:00",
+    "run_start_time": "2026-12-16T08:52:02.964582+00:00"
   }
 ]
