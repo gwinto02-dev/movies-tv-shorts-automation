@@ -5899,5 +5899,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-16T08:52:02.964582+00:00",
     "run_start_time": "2026-12-16T08:52:02.964582+00:00"
+  },
+  {
+    "tmdb_id": 1263337,
+    "title": "Heart of the Beast",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-16T21:27:42.329913+00:00",
+    "run_start_time": "2026-12-16T21:27:42.329913+00:00"
+  },
+  {
+    "tmdb_id": 617126,
+    "title": "The Fantastic 4: First Steps",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-16T21:27:42.329913+00:00",
+    "run_start_time": "2026-12-16T21:27:42.329913+00:00"
+  },
+  {
+    "tmdb_id": 299534,
+    "title": "Avengers: Endgame",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-16T21:27:42.329913+00:00",
+    "run_start_time": "2026-12-16T21:27:42.329913+00:00"
   }
 ]
