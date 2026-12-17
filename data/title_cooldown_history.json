@@ -5941,5 +5941,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-17T06:45:34.500961+00:00",
     "run_start_time": "2026-12-17T06:45:34.500961+00:00"
+  },
+  {
+    "tmdb_id": 1560520,
+    "title": "Batman: Knightfall Part 1: Knightfall",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-17T13:53:23.017377+00:00",
+    "run_start_time": "2026-12-17T13:53:23.017377+00:00"
+  },
+  {
+    "tmdb_id": 1621552,
+    "title": "Facing El Chapo",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-17T13:53:23.017377+00:00",
+    "run_start_time": "2026-12-17T13:53:23.017377+00:00"
+  },
+  {
+    "tmdb_id": 424,
+    "title": "Schindler's List",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-17T13:53:23.017377+00:00",
+    "run_start_time": "2026-12-17T13:53:23.017377+00:00"
   }
 ]
