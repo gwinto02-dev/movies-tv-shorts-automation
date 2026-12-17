@@ -5920,5 +5920,26 @@
     "concept_type": "Decade Spotlight Trio",
     "timestamp": "2026-12-16T21:27:42.329913+00:00",
     "run_start_time": "2026-12-16T21:27:42.329913+00:00"
+  },
+  {
+    "tmdb_id": 1461490,
+    "title": "Hershey",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-17T06:45:34.500961+00:00",
+    "run_start_time": "2026-12-17T06:45:34.500961+00:00"
+  },
+  {
+    "tmdb_id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-17T06:45:34.500961+00:00",
+    "run_start_time": "2026-12-17T06:45:34.500961+00:00"
+  },
+  {
+    "tmdb_id": 1241803,
+    "title": "Les Misérables",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-17T06:45:34.500961+00:00",
+    "run_start_time": "2026-12-17T06:45:34.500961+00:00"
   }
 ]
