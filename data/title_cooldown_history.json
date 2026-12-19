@@ -6109,5 +6109,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-19T17:24:13.336963+00:00",
     "run_start_time": "2026-12-19T17:24:13.336963+00:00"
+  },
+  {
+    "tmdb_id": 8871,
+    "title": "How the Grinch Stole Christmas",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-19T21:47:42.116672+00:00",
+    "run_start_time": "2026-12-19T21:47:42.116672+00:00"
+  },
+  {
+    "tmdb_id": 122,
+    "title": "The Lord of the Rings: The Return of the King",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-19T21:47:42.116672+00:00",
+    "run_start_time": "2026-12-19T21:47:42.116672+00:00"
+  },
+  {
+    "tmdb_id": 335984,
+    "title": "Blade Runner 2049",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-19T21:47:42.116672+00:00",
+    "run_start_time": "2026-12-19T21:47:42.116672+00:00"
   }
 ]
