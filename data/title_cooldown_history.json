@@ -6193,5 +6193,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-20T17:34:53.489352+00:00",
     "run_start_time": "2026-12-20T17:34:53.489352+00:00"
+  },
+  {
+    "tmdb_id": 1170608,
+    "title": "Dune: Part Three",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-20T21:59:57.844971+00:00",
+    "run_start_time": "2026-12-20T21:59:57.844971+00:00"
+  },
+  {
+    "tmdb_id": 1381273,
+    "title": "Paper Tiger",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-20T21:59:57.844971+00:00",
+    "run_start_time": "2026-12-20T21:59:57.844971+00:00"
+  },
+  {
+    "tmdb_id": 693134,
+    "title": "Dune: Part Two",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-20T21:59:57.844971+00:00",
+    "run_start_time": "2026-12-20T21:59:57.844971+00:00"
   }
 ]
