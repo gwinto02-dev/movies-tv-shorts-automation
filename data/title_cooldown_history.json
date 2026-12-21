@@ -6235,5 +6235,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-21T06:36:53.270549+00:00",
     "run_start_time": "2026-12-21T06:36:53.270549+00:00"
+  },
+  {
+    "tmdb_id": 637,
+    "title": "Life Is Beautiful",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-21T16:25:57.681328+00:00",
+    "run_start_time": "2026-12-21T16:25:57.681328+00:00"
+  },
+  {
+    "tmdb_id": 510,
+    "title": "One Flew Over the Cuckoo's Nest",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-21T16:25:57.681328+00:00",
+    "run_start_time": "2026-12-21T16:25:57.681328+00:00"
+  },
+  {
+    "tmdb_id": 4935,
+    "title": "Howl's Moving Castle",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-21T16:25:57.681328+00:00",
+    "run_start_time": "2026-12-21T16:25:57.681328+00:00"
   }
 ]
