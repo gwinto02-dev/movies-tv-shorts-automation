@@ -6214,5 +6214,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-20T21:59:57.844971+00:00",
     "run_start_time": "2026-12-20T21:59:57.844971+00:00"
+  },
+  {
+    "tmdb_id": 1884240,
+    "title": "Doomsday Avengers",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-21T06:36:53.270549+00:00",
+    "run_start_time": "2026-12-21T06:36:53.270549+00:00"
+  },
+  {
+    "tmdb_id": 1083381,
+    "title": "Backrooms",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-21T06:36:53.270549+00:00",
+    "run_start_time": "2026-12-21T06:36:53.270549+00:00"
+  },
+  {
+    "tmdb_id": 1692422,
+    "title": "Rain Catcher",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-21T06:36:53.270549+00:00",
+    "run_start_time": "2026-12-21T06:36:53.270549+00:00"
   }
 ]
