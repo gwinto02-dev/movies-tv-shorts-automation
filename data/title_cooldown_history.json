@@ -6277,5 +6277,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-22T01:04:25.956599+00:00",
     "run_start_time": "2026-12-22T01:04:25.956599+00:00"
+  },
+  {
+    "tmdb_id": 1726,
+    "title": "Iron Man",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-22T14:43:47.777872+00:00",
+    "run_start_time": "2026-12-22T14:43:47.777872+00:00"
+  },
+  {
+    "tmdb_id": 1153576,
+    "title": "Street Fighter",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-22T14:43:47.777872+00:00",
+    "run_start_time": "2026-12-22T14:43:47.777872+00:00"
+  },
+  {
+    "tmdb_id": 1559982,
+    "title": "Give Me Some Sugah",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-22T14:43:47.777872+00:00",
+    "run_start_time": "2026-12-22T14:43:47.777872+00:00"
   }
 ]
