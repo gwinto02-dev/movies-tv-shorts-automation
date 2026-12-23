@@ -6319,5 +6319,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-22T23:37:23.522262+00:00",
     "run_start_time": "2026-12-22T23:37:23.522262+00:00"
+  },
+  {
+    "tmdb_id": 1177369,
+    "title": "The Legend of Zelda",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-23T06:43:32.846952+00:00",
+    "run_start_time": "2026-12-23T06:43:32.846952+00:00"
+  },
+  {
+    "tmdb_id": 1248832,
+    "title": "Digger",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-23T06:43:32.846952+00:00",
+    "run_start_time": "2026-12-23T06:43:32.846952+00:00"
+  },
+  {
+    "tmdb_id": 1487852,
+    "title": "March of the Jaguars",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-23T06:43:32.846952+00:00",
+    "run_start_time": "2026-12-23T06:43:32.846952+00:00"
   }
 ]
