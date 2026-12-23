@@ -6361,5 +6361,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-23T14:29:51.997969+00:00",
     "run_start_time": "2026-12-23T14:29:51.997969+00:00"
+  },
+  {
+    "tmdb_id": 1620334,
+    "title": "Revenge",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-23T23:36:28.919685+00:00",
+    "run_start_time": "2026-12-23T23:36:28.919685+00:00"
+  },
+  {
+    "tmdb_id": 1540936,
+    "title": "Anything but Ghosts",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-23T23:36:28.919685+00:00",
+    "run_start_time": "2026-12-23T23:36:28.919685+00:00"
+  },
+  {
+    "tmdb_id": 1480574,
+    "title": "Just Play Dead",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-23T23:36:28.919685+00:00",
+    "run_start_time": "2026-12-23T23:36:28.919685+00:00"
   }
 ]
