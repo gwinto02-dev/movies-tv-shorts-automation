@@ -6340,5 +6340,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-23T06:43:32.846952+00:00",
     "run_start_time": "2026-12-23T06:43:32.846952+00:00"
+  },
+  {
+    "tmdb_id": 1875708,
+    "title": "Recep Ivedik 8 - Part 2: The Mole",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-23T14:29:51.997969+00:00",
+    "run_start_time": "2026-12-23T14:29:51.997969+00:00"
+  },
+  {
+    "tmdb_id": 453395,
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-23T14:29:51.997969+00:00",
+    "run_start_time": "2026-12-23T14:29:51.997969+00:00"
+  },
+  {
+    "tmdb_id": 414906,
+    "title": "The Batman",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-23T14:29:51.997969+00:00",
+    "run_start_time": "2026-12-23T14:29:51.997969+00:00"
   }
 ]
