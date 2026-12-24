@@ -6403,5 +6403,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-24T06:53:33.946376+00:00",
     "run_start_time": "2026-12-24T06:53:33.946376+00:00"
+  },
+  {
+    "tmdb_id": 566525,
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-24T14:30:42.380858+00:00",
+    "run_start_time": "2026-12-24T14:30:42.380858+00:00"
+  },
+  {
+    "tmdb_id": 1084244,
+    "title": "Toy Story 5",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-24T14:30:42.380858+00:00",
+    "run_start_time": "2026-12-24T14:30:42.380858+00:00"
+  },
+  {
+    "tmdb_id": 1275779,
+    "title": "Disclosure Day",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-24T14:30:42.380858+00:00",
+    "run_start_time": "2026-12-24T14:30:42.380858+00:00"
   }
 ]
