@@ -6424,5 +6424,26 @@
     "concept_type": "Decade Spotlight Trio",
     "timestamp": "2026-12-24T14:30:42.380858+00:00",
     "run_start_time": "2026-12-24T14:30:42.380858+00:00"
+  },
+  {
+    "tmdb_id": 1124,
+    "title": "The Prestige",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-24T23:18:22.466440+00:00",
+    "run_start_time": "2026-12-24T23:18:22.466440+00:00"
+  },
+  {
+    "tmdb_id": 8966,
+    "title": "Twilight",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-24T23:18:22.466440+00:00",
+    "run_start_time": "2026-12-24T23:18:22.466440+00:00"
+  },
+  {
+    "tmdb_id": 1440769,
+    "title": "The Beekeeper 2",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-24T23:18:22.466440+00:00",
+    "run_start_time": "2026-12-24T23:18:22.466440+00:00"
   }
 ]
