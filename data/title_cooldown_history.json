@@ -6382,5 +6382,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-23T23:36:28.919685+00:00",
     "run_start_time": "2026-12-23T23:36:28.919685+00:00"
+  },
+  {
+    "tmdb_id": 496243,
+    "title": "Parasite",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-24T06:53:33.946376+00:00",
+    "run_start_time": "2026-12-24T06:53:33.946376+00:00"
+  },
+  {
+    "tmdb_id": 76341,
+    "title": "Mad Max: Fury Road",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-24T06:53:33.946376+00:00",
+    "run_start_time": "2026-12-24T06:53:33.946376+00:00"
+  },
+  {
+    "tmdb_id": 360920,
+    "title": "The Grinch",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-24T06:53:33.946376+00:00",
+    "run_start_time": "2026-12-24T06:53:33.946376+00:00"
   }
 ]
