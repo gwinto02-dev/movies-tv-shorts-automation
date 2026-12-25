@@ -6466,5 +6466,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-25T07:11:44.941213+00:00",
     "run_start_time": "2026-12-25T07:11:44.941213+00:00"
+  },
+  {
+    "tmdb_id": 120,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-25T19:07:13.593392+00:00",
+    "run_start_time": "2026-12-25T19:07:13.593392+00:00"
+  },
+  {
+    "tmdb_id": 429,
+    "title": "The Good, the Bad and the Ugly",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-25T19:07:13.593392+00:00",
+    "run_start_time": "2026-12-25T19:07:13.593392+00:00"
+  },
+  {
+    "tmdb_id": 244786,
+    "title": "Whiplash",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-25T19:07:13.593392+00:00",
+    "run_start_time": "2026-12-25T19:07:13.593392+00:00"
   }
 ]
