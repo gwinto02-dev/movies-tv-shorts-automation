@@ -6445,5 +6445,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-24T23:18:22.466440+00:00",
     "run_start_time": "2026-12-24T23:18:22.466440+00:00"
+  },
+  {
+    "tmdb_id": 1395907,
+    "title": "Adhure Hum Adhure Tum",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-25T07:11:44.941213+00:00",
+    "run_start_time": "2026-12-25T07:11:44.941213+00:00"
+  },
+  {
+    "tmdb_id": 1313587,
+    "title": "GROTESQQQUE",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-25T07:11:44.941213+00:00",
+    "run_start_time": "2026-12-25T07:11:44.941213+00:00"
+  },
+  {
+    "tmdb_id": 1704200,
+    "title": "Hail Mary",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-25T07:11:44.941213+00:00",
+    "run_start_time": "2026-12-25T07:11:44.941213+00:00"
   }
 ]
