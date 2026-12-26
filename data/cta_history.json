@@ -1593,5 +1593,10 @@
     "cta_style": "direct_ask",
     "text": "Hit that subscribe button for daily movie picks and tell me your favorite in the comments!",
     "timestamp": "2026-12-25T19:07:35.009298+00:00"
+  },
+  {
+    "cta_style": "direct_ask",
+    "text": "Which of these upcoming movies are you watching first? Subscribe for more daily film spotlights!",
+    "timestamp": "2026-12-26T06:52:21.512862+00:00"
   }
 ]
