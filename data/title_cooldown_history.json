@@ -6508,5 +6508,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-26T06:51:52.439910+00:00",
     "run_start_time": "2026-12-26T06:51:52.439910+00:00"
+  },
+  {
+    "tmdb_id": 771,
+    "title": "Home Alone",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-26T13:52:44.637353+00:00",
+    "run_start_time": "2026-12-26T13:52:44.637353+00:00"
+  },
+  {
+    "tmdb_id": 562,
+    "title": "Die Hard",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-26T13:52:44.637353+00:00",
+    "run_start_time": "2026-12-26T13:52:44.637353+00:00"
+  },
+  {
+    "tmdb_id": 1422041,
+    "title": "LA BOLA NEGRA",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2026-12-26T13:52:44.637353+00:00",
+    "run_start_time": "2026-12-26T13:52:44.637353+00:00"
   }
 ]
