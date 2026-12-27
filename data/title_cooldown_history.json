@@ -6571,5 +6571,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-27T06:43:56.519570+00:00",
     "run_start_time": "2026-12-27T06:43:56.519570+00:00"
+  },
+  {
+    "tmdb_id": 13,
+    "title": "Forrest Gump",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-27T14:06:03.940713+00:00",
+    "run_start_time": "2026-12-27T14:06:03.940713+00:00"
+  },
+  {
+    "tmdb_id": 807,
+    "title": "Se7en",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-27T14:06:03.940713+00:00",
+    "run_start_time": "2026-12-27T14:06:03.940713+00:00"
+  },
+  {
+    "tmdb_id": 423,
+    "title": "The Pianist",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-27T14:06:03.940713+00:00",
+    "run_start_time": "2026-12-27T14:06:03.940713+00:00"
   }
 ]
