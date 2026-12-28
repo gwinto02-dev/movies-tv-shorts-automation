@@ -6634,5 +6634,26 @@
     "concept_type": "Upcoming Spotlight Trio",
     "timestamp": "2026-12-28T07:34:37.645192+00:00",
     "run_start_time": "2026-12-28T07:34:37.645192+00:00"
+  },
+  {
+    "tmdb_id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-28T23:06:03.608614+00:00",
+    "run_start_time": "2026-12-28T23:06:03.608614+00:00"
+  },
+  {
+    "tmdb_id": 950028,
+    "title": "The Invite",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-28T23:06:03.608614+00:00",
+    "run_start_time": "2026-12-28T23:06:03.608614+00:00"
+  },
+  {
+    "tmdb_id": 1483525,
+    "title": "Possible Love",
+    "concept_type": "Trending Trio",
+    "timestamp": "2026-12-28T23:06:03.608614+00:00",
+    "run_start_time": "2026-12-28T23:06:03.608614+00:00"
   }
 ]
