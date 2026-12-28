@@ -6613,5 +6613,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2026-12-27T22:42:37.820788+00:00",
     "run_start_time": "2026-12-27T22:42:37.820788+00:00"
+  },
+  {
+    "tmdb_id": 1372443,
+    "title": "Mr. Irrelevant",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-28T07:34:37.645192+00:00",
+    "run_start_time": "2026-12-28T07:34:37.645192+00:00"
+  },
+  {
+    "tmdb_id": 1437696,
+    "title": "Fatherland",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-28T07:34:37.645192+00:00",
+    "run_start_time": "2026-12-28T07:34:37.645192+00:00"
+  },
+  {
+    "tmdb_id": 1492198,
+    "title": "Artificial",
+    "concept_type": "Upcoming Spotlight Trio",
+    "timestamp": "2026-12-28T07:34:37.645192+00:00",
+    "run_start_time": "2026-12-28T07:34:37.645192+00:00"
   }
 ]
