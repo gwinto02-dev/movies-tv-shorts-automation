@@ -6676,5 +6676,26 @@
     "concept_type": "Genre-Diverse Trio",
     "timestamp": "2026-12-29T07:52:49.625379+00:00",
     "run_start_time": "2026-12-29T07:52:49.625379+00:00"
+  },
+  {
+    "tmdb_id": 299536,
+    "title": "Avengers: Infinity War",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-29T20:32:41.712307+00:00",
+    "run_start_time": "2026-12-29T20:32:41.712307+00:00"
+  },
+  {
+    "tmdb_id": 1318314,
+    "title": "Irandu Vaanam",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-29T20:32:41.712307+00:00",
+    "run_start_time": "2026-12-29T20:32:41.712307+00:00"
+  },
+  {
+    "tmdb_id": 466272,
+    "title": "Once Upon a Time in... Hollywood",
+    "concept_type": "Decade Spotlight Trio",
+    "timestamp": "2026-12-29T20:32:41.712307+00:00",
+    "run_start_time": "2026-12-29T20:32:41.712307+00:00"
   }
 ]
