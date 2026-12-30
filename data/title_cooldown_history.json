@@ -6718,5 +6718,26 @@
     "concept_type": "Decade Spotlight Trio",
     "timestamp": "2026-12-30T07:28:30.966659+00:00",
     "run_start_time": "2026-12-30T07:28:30.966659+00:00"
+  },
+  {
+    "tmdb_id": 346,
+    "title": "Seven Samurai",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-30T19:58:53.947168+00:00",
+    "run_start_time": "2026-12-30T19:58:53.947168+00:00"
+  },
+  {
+    "tmdb_id": 769,
+    "title": "GoodFellas",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-30T19:58:53.947168+00:00",
+    "run_start_time": "2026-12-30T19:58:53.947168+00:00"
+  },
+  {
+    "tmdb_id": 121,
+    "title": "The Lord of the Rings: The Two Towers",
+    "concept_type": "Underrated Trio",
+    "timestamp": "2026-12-30T19:58:53.947168+00:00",
+    "run_start_time": "2026-12-30T19:58:53.947168+00:00"
   }
 ]
