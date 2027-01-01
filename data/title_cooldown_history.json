@@ -6781,5 +6781,26 @@
     "concept_type": "Underrated Trio",
     "timestamp": "2026-12-31T20:18:25.651597+00:00",
     "run_start_time": "2026-12-31T20:18:25.651597+00:00"
+  },
+  {
+    "tmdb_id": 1567605,
+    "title": "Ebenezer",
+    "concept_type": "Trending Trio",
+    "timestamp": "2027-01-01T07:45:40.210491+00:00",
+    "run_start_time": "2027-01-01T07:45:40.210491+00:00"
+  },
+  {
+    "tmdb_id": 1325734,
+    "title": "The Drama",
+    "concept_type": "Trending Trio",
+    "timestamp": "2027-01-01T07:45:40.210491+00:00",
+    "run_start_time": "2027-01-01T07:45:40.210491+00:00"
+  },
+  {
+    "tmdb_id": 1101383,
+    "title": "The End of Oak Street",
+    "concept_type": "Trending Trio",
+    "timestamp": "2027-01-01T07:45:40.210491+00:00",
+    "run_start_time": "2027-01-01T07:45:40.210491+00:00"
   }
 ]
