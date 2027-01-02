@@ -6823,5 +6823,26 @@
     "concept_type": "Trending Trio",
     "timestamp": "2027-01-01T20:37:07.593746+00:00",
     "run_start_time": "2027-01-01T20:37:07.593746+00:00"
+  },
+  {
+    "tmdb_id": 49026,
+    "title": "The Dark Knight Rises",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2027-01-02T07:20:44.472168+00:00",
+    "run_start_time": "2027-01-02T07:20:44.472168+00:00"
+  },
+  {
+    "tmdb_id": 674,
+    "title": "Harry Potter and the Goblet of Fire",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2027-01-02T07:20:44.472168+00:00",
+    "run_start_time": "2027-01-02T07:20:44.472168+00:00"
+  },
+  {
+    "tmdb_id": 272,
+    "title": "Batman Begins",
+    "concept_type": "Genre-Diverse Trio",
+    "timestamp": "2027-01-02T07:20:44.472168+00:00",
+    "run_start_time": "2027-01-02T07:20:44.472168+00:00"
   }
 ]
